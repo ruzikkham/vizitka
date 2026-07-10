@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя визитка</title>
+
+    <!-- БАГ №1: стили не подключаются. Проверь имя файла — как он называется на самом деле? -->
+    <link rel="stylesheet" href="style.css"> <!-- Было: styles.css, стало: style.css -->
+</head>
+<body>
+<main class="card">
+    <!-- TODO: замени на свои инициалы или любимое эмодзи -->
+    <div class="avatar">💙</div>
+
+    <!-- TODO: впиши своё имя -->
+    <h1 class="name">Рузиля Хамдеева</h1>
+
+    <!-- TODO: впиши, кто ты -->
+    <p class="role">Студент 1 курса · будущий фронтендер)</p>
+
+    <!-- TODO: пара предложений о себе -->
+    <p class="bio">
+        Мне очень нравится азиатская культура. Люблю слушать k-pop, смотреть дорамы и аниме. Сейчас еще подсела на турецкие сериалы. В будущем хочу путешествовать.
+    </p>
+
+    <h2 class="subtitle">Мои увлечения:</h2>
+    <ul class="interests">
+        <!-- TODO: впиши свои увлечения (можно больше трёх) -->
+        <li>Творчество</li>
+
+        <!-- БАГ №2: этот пункт списка не отображается как надо. Точно ли это тег списка? -->
+        <li>Музыка</li> <!-- поменяля <il> на <li> -->
+
+        <li>Готовка</li>
+    </ul>
+
+    <div class="actions">
+        <!-- БАГ №3: id этой кнопки не совпадает с тем, что ищет script.js.
+        Кнопка «Показать контакт» не работает (загляни в консоль браузера — F12). -->
+        <button id="contactBtn" class="btn">Показать контакт</button> <!-- поменяла contact-btn на contactBtn -->
+
+        <button id="theme-btn" class="btn btn-ghost">🌙 Тема</button>
+
+        <button id="like-btn" class="btn btn-like">❤️ Нравится: <span id="like-count">0</span></button>
+    </div>
+    <a href="https://vk.com/ruzilya2007" target="_blank" rel="noopener noreferrer" class="profile-link">Мой профиль</a>
+
+    <!-- почта спрятана, пока не нажмут кнопку -->
+    <p id="contact" class="contact hidden">
+        <!-- TODO: впиши свою почту -->
+        ✉️ ruzilya.khamdeeva@yandex.ru
+    </p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
